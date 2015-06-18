@@ -6,9 +6,11 @@ XamiAndAR is a library for developing Android Augmented Reality applications usi
 ![](http://oi59.tinypic.com/2s13fyf.jpg)
 Download the zipped folder from GitHub repository. Unzip the downloaded folder. The folder contains XamiAndAR.dll which has to be added to Xamarin.Android project which can be used further to build Augmented Reality applications. We can use both Xamarin Studio and Visual Studio with Xamarin plugin to build Augmented Reality applications using this XamiAndAR library. As it is a binding library to AndAR library, you can go through the documentation part of the AndAR and later can follow the same to achieve Augmented Reality using Xamarin.Android. You can go through getting started documentation of Xamarin.Android here: http://developer.xamarin.com/guides/android/getting_started/ 
 Sample project to start XamiAndAR is being provided with the library named XamiAndARApp. This project is a Xamarin.Android project which covers basic functionalities that you can implement to achieve marker based AR using XamiAndAR. In order to run this project provided with the library please use Visual Studio 2013 or Xamarin Studio. Please print the marker “Hiro” provided as a pdf file placed inside “Marker” folder available within the XamiAndARApp project folder. Once you run the XamiAndARApp project (Which utilizes XamiAndAR library) on your Android phone, your phone’s rear camera will be accessed and then you need point out the rear camera to the printed Hiro marker. Once you point out the camera to the Hiro marker, default 3D object will be overlaid onto the printed marker in the camera view of the application. This demo works well on Android 3.1 and above versions (i.e. HoneyComb and above). 
+
+Download the XamiAndAR library along with the sample project: https://github.com/chetanshetty/XamiAndAR/
+
 References:
 AndAR - https://code.google.com/p/andar/
-
 
 
 
